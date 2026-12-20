@@ -2,8 +2,8 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace FizzBuzzSolutionNew
-{
+namespace FizzBuzzSolutionNew   // Immutable result of a  FizzBuzzDetector 
+{  
     public class FizzBuzzResult
     {
         public FizzBuzzResult(string outputString, int count)
@@ -12,11 +12,11 @@ namespace FizzBuzzSolutionNew
             Count = count;
         }
 
-        ///The text with replaced words 
-        public string OutputString { get; }
+       
+        public string OutputString { get; }  //The text with replaced words 
 
-        /// The number of Fizz, Buzz and FizzBuzz words in the output
-        public int Count { get; }
+     
+        public int Count { get; }    // The number of Fizz, Buzz and FizzBuzz words in the output
     }
 }
 
